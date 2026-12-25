@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>What Happened Here — Support</title>
+    <style>
+        :root {
+            --bg: #fafafa;
+            --text: #1a1a1a;
+            --muted: #666;
+            --link: #0066cc;
+            --link-hover: #004499;
+            --card-bg: #ffffff;
+            --border: #e0e0e0;
+            --heading: #1a1a1a;
+        }
+        @media (prefers-color-scheme: dark) {
+            :root {
+                --bg: #121212;
+                --text: #e0e0e0;
+                --muted: #aaa;
+                --link: #66a3ff;
+                --link-hover: #88bfff;
+                --card-bg: #1e1e1e;
+                --border: #333;
+                --heading: #f0f0f0;
+            }
+        }
+        * { box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 24px 16px;
+            background: var(--bg);
+            color: var(--text);
+            max-width: 720px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        h1, h2, h3 { color: var(--heading); margin-top: 1.5em; margin-bottom: 0.5em; }
+        h1 { font-size: 1.8rem; border-bottom: 1px solid var(--border); padding-bottom: 0.5em; }
+        h2 { font-size: 1.4rem; }
+        h3 { font-size: 1.1rem; }
+        p { margin: 0.8em 0; }
+        a { color: var(--link); text-decoration: none; }
+        a:hover { text-decoration: underline; color: var(--link-hover); }
+        ul { padding-left: 1.2em; }
+        li { margin: 0.4em 0; }
+        .card {
+            background: var(--card-bg);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 20px;
+            margin: 16px 0;
+        }
+        .footer {
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 1px solid var(--border);
+            font-size: 0.9rem;
+            color: var(--muted);
+        }
+        .nav-links {
+            display: flex;
+            gap: 16px;
+            margin-bottom: 24px;
+            flex-wrap: wrap;
+        }
+        .nav-links a {
+            padding: 8px 16px;
+            background: var(--card-bg);
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            font-size: 0.9rem;
+        }
+        .nav-links a:hover { background: var(--border); }
+    </style>
+</head>
+<body>
+    <nav class="nav-links">
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="terms.html">Terms of Service</a>
+    </nav>
+
+    <h1>What Happened Here — Support</h1>
+
+    <p><strong>What Happened Here</strong> lets you see what people posted at any place — photos, videos, and text pinned to an exact location and time. Browse a feed or a map of posts around you. No account needed to browse.</p>
+
+    <div class="card">
+        <h2>How it works</h2>
+        <ul>
+            <li><strong>Browse</strong> — Open the app and see posts near you on a map or in a feed.</li>
+            <li><strong>Post</strong> — Sign in with Apple, Google, or Facebook to add your own photos, videos, or text at a precise location you choose on the map.</li>
+            <li><strong>Your data</strong> — Posts are public. Location metadata is stripped from photos and videos before upload. Your device location is only used while the app is open to show nearby posts and place new ones.</li>
+        </ul>
+    </div>
+
+    <div class="card">
+        <h2>Frequently Asked Questions</h2>
+
+        <h3>How do I report a post?</h3>
+        <p>Tap the more menu on any post and choose "Report". Select a reason and add an optional note. Reports are reviewed within 24 hours. Abusive content is removed and the author may be ejected.</p>
+
+        <h3>How do I block someone?</h3>
+        <p>From the more menu on a post, choose "Block Author". Their posts will disappear immediately from your feed and map. You can manage blocked users in Settings.</p>
+
+        <h3>How do I delete my own post?</h3>
+        <p>Open your post, tap the more menu, and choose "Delete". Confirm the deletion. The post is removed for everyone.</p>
+
+        <h3>How do I delete my account?</h3>
+        <p>Go to Settings → Account → Delete Account. This permanently deletes your account and all your posts. This cannot be undone.</p>
+
+        <h3>Is there advertising or tracking?</h3>
+        <p>No. The app has no ads, no analytics, no tracking, and does not sell your data.</p>
+
+        <h3>What about children?</h3>
+        <p>Children under 13 must not use the app.</p>
+    </div>
+
+    <div class="card">
+        <h2>Contact</h2>
+        <p>Email: <a href="mailto:abhinav@abhinavmathur.net">abhinav@abhinavmathur.net</a></p>
+        <p>Developer: Abhinav Mathur</p>
+    </div>
+
+    <div class="footer">
+        <p><a href="privacy.html">Privacy Policy</a> · <a href="terms.html">Terms of Service</a></p>
+        <p>Effective date: 2026-11-25</p>
+    </div>
+</body>
+</html>
