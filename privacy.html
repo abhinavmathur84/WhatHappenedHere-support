@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>What Happened Here — Privacy Policy</title>
+    <style>
+        :root {
+            --bg: #fafafa;
+            --text: #1a1a1a;
+            --muted: #666;
+            --link: #0066cc;
+            --link-hover: #004499;
+            --card-bg: #ffffff;
+            --border: #e0e0e0;
+            --heading: #1a1a1a;
+        }
+        @media (prefers-color-scheme: dark) {
+            :root {
+                --bg: #121212;
+                --text: #e0e0e0;
+                --muted: #aaa;
+                --link: #66a3ff;
+                --link-hover: #88bfff;
+                --card-bg: #1e1e1e;
+                --border: #333;
+                --heading: #f0f0f0;
+            }
+        }
+        * { box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 24px 16px;
+            background: var(--bg);
+            color: var(--text);
+            max-width: 720px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        h1, h2, h3 { color: var(--heading); margin-top: 1.5em; margin-bottom: 0.5em; }
+        h1 { font-size: 1.8rem; border-bottom: 1px solid var(--border); padding-bottom: 0.5em; }
+        h2 { font-size: 1.4rem; }
+        h3 { font-size: 1.1rem; }
+        p { margin: 0.8em 0; }
+        a { color: var(--link); text-decoration: none; }
+        a:hover { text-decoration: underline; color: var(--link-hover); }
+        ul { padding-left: 1.2em; }
+        li { margin: 0.4em 0; }
+        .card {
+            background: var(--card-bg);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 20px;
+            margin: 16px 0;
+        }
+        .footer {
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 1px solid var(--border);
+            font-size: 0.9rem;
+            color: var(--muted);
+        }
+        .nav-links {
+            display: flex;
+            gap: 16px;
+            margin-bottom: 24px;
+            flex-wrap: wrap;
+        }
+        .nav-links a {
+            padding: 8px 16px;
+            background: var(--card-bg);
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            font-size: 0.9rem;
+        }
+        .nav-links a:hover { background: var(--border); }
+    </style>
+</head>
+<body>
+    <nav class="nav-links">
+        <a href="index.html">Support</a>
+        <a href="terms.html">Terms of Service</a>
+    </nav>
+
+    <h1>Privacy Policy</h1>
+    <p><strong>Effective date:</strong> 2026-12-24</p>
+    <p><strong>App:</strong> What Happened Here</p>
+    <p><strong>Developer:</strong> Abhinav Mathur</p>
+    <p><strong>Contact:</strong> <a href="mailto:abhinav@abhinavmathur.net">abhinav@abhinavmathur.net</a></p>
+
+    <div class="card">
+        <h2>Overview</h2>
+        <p>What Happened Here lets you browse and create location-tagged posts — photos, videos, and text pinned to an exact place and time. This policy explains what data we collect, how we use it, which outside services receive it, and your choices.</p>
+    </div>
+
+    <div class="card">
+        <h2>Data We Collect</h2>
+
+        <h3>Account information</h3>
+        <ul>
+            <li>When you first open the app, Firebase Authentication creates an anonymous account for you. You can optionally sign in with Apple or Google instead.</li>
+            <li>We store a user ID, the sign-in method (anonymous, Apple, or Google), and a nickname. The nickname is a random one generated from your user ID unless you choose your own.</li>
+            <li>The app does not show your real name or email address and does not copy them into your posts. Firebase Authentication keeps the account record that Apple or Google provides at sign-in.</li>
+        </ul>
+
+        <h3>Posts you create</h3>
+        <ul>
+            <li>Text (up to 500 characters), up to 4 photos and 1 video (up to 30 seconds).</li>
+            <li>The exact location pin you choose on the map, and the place name shown with it.</li>
+            <li>The time the post happened (chosen by you) and the time it was created or last changed.</li>
+            <li>Your user ID and nickname as the author.</li>
+        </ul>
+
+        <h3>Reports you submit</h3>
+        <ul>
+            <li>Report reason, optional note (up to 300 characters), and the post being reported.</li>
+            <li>Your user ID as the reporter.</li>
+        </ul>
+
+        <h3>Device location (while the app is open, with your permission)</h3>
+        <ul>
+            <li>Used to show nearby posts on the map and feed, to help you place a new post, and to show nearby history (see "Location Sent to Third-Party Services" below).</li>
+            <li>Not stored except as the location pin of a post you choose to publish.</li>
+        </ul>
+
+        <h3>Stored on your device only</h3>
+        <ul>
+            <li>Your list of blocked users and local settings such as search radius and whether you accepted the terms.</li>
+            <li>A 24-hour cache of nearby history results, so the app loads faster.</li>
+            <li>Crash reports. They stay on your device unless you choose to share them.</li>
+        </ul>
+    </div>
+
+    <div class="card">
+        <h2>How We Use Your Data</h2>
+        <ul>
+            <li>To display posts publicly on the map and in feeds.</li>
+            <li>To associate posts with your account so you can manage them.</li>
+            <li>To review reports and enforce community standards.</li>
+            <li>To provide the core functionality of the app.</li>
+        </ul>
+    </div>
+
+    <div class="card">
+        <h2>Where Your Data Is Stored</h2>
+        <ul>
+            <li><strong>Google Firebase (Authentication and Cloud Firestore):</strong> account records, posts, and reports. Posts are readable by everyone only while they are visible; the author can always read their own posts.</li>
+            <li><strong>Cloudinary:</strong> the photos and videos you attach to a post, and their thumbnails, are uploaded to and served from Cloudinary.</li>
+            <li>We do not use Apple CloudKit, Facebook sign-in, Firebase Storage, or analytics services.</li>
+        </ul>
+    </div>
+
+    <div class="card">
+        <h2>Location Sent to Third-Party Services</h2>
+        <p>Some features send your device's coordinates to outside services. Only the coordinates are sent for these requests. Your account, posts and nickname are not.</p>
+        <ul>
+            <li><strong>Apple (place names):</strong> To show the name of the place you are near, the app sends your coordinates to Apple's reverse-geocoding service (CLGeocoder, provided by Apple Maps). Apple's handling of this data is described in its <a href="https://www.apple.com/legal/privacy/">Privacy Policy</a>.</li>
+            <li><strong>Wikipedia and Wikimedia Commons (nearby history):</strong> To show historical articles and photos near you, the app sends your coordinates to the Wikipedia GeoSearch and Wikimedia Commons GeoSearch services, operated by the Wikimedia Foundation. Those requests also reveal your IP address to Wikimedia, as with any web request. See the <a href="https://foundation.wikimedia.org/wiki/Policy:Privacy_policy">Wikimedia Foundation Privacy Policy</a>.</li>
+            <li>These requests do not include your account, user ID or nickname. They carry only a generic app identifier in the request header (User-Agent).</li>
+        </ul>
+    </div>
+
+    <div class="card">
+        <h2>Photo and Video Metadata</h2>
+        <p>Before upload, we strip all GPS/EXIF metadata from photos and videos. The location attached to a post is only the pin you explicitly choose on the map.</p>
+    </div>
+
+    <div class="card">
+        <h2>Deleting Posts and Accounts</h2>
+        <ul>
+            <li><strong>Delete a post:</strong> the post is hidden from everyone and no longer appears in the app. We keep a record of it in our database, marked as deleted. Photos and videos attached to a deleted post may remain in our media storage.</li>
+            <li><strong>Delete your account:</strong> where the app offers Delete Account, your posts are hidden as described above and your sign-in account is deleted. You can also ask us to delete your account by emailing us at the address in the Contact section below.</li>
+            <li><strong>Block users:</strong> their posts disappear from your view immediately. The block list is stored only on your device.</li>
+        </ul>
+    </div>
+
+    <div class="card">
+        <h2>What We Do Not Do</h2>
+        <ul>
+            <li>No advertising, and no advertising SDKs.</li>
+            <li>No analytics or tracking. We do not track you across other apps and websites.</li>
+            <li>No data sold to third parties.</li>
+            <li>No access to your contacts, photos library, or other personal data beyond what you explicitly provide (photos and videos you pick or capture for a post).</li>
+        </ul>
+    </div>
+
+    <div class="card">
+        <h2>Children</h2>
+        <p>Children under 13 must not use this app. We do not knowingly collect data from children under 13.</p>
+    </div>
+
+    <div class="card">
+        <h2>Changes to This Policy</h2>
+        <p>We may update this policy. The effective date at the top will reflect the latest version.</p>
+    </div>
+
+    <div class="card">
+        <h2>Contact</h2>
+        <p>Questions about this policy? Email <a href="mailto:abhinav@abhinavmathur.net">abhinav@abhinavmathur.net</a>.</p>
+    </div>
+
+    <div class="footer">
+        <p><a href="index.html">Support</a> · <a href="terms.html">Terms of Service</a></p>
+    </div>
+</body>
+</html>
